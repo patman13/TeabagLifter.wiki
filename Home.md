@@ -11,6 +11,8 @@ Welcome to the TeabagLifter wiki!
 
 ## Power Switch ##
 
-[Olollu Power Switch](https://www.pololu.com/product/2808)
+[Plollu Power Switch](https://www.pololu.com/product/2808)
+
+
 
 ![](https://www.pololu.com/product/2808/pictures#lightbox-picture0J6761)
