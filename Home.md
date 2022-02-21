@@ -8,6 +8,7 @@
 
 ## Schaltplan
 
+[[/images/circuit.jpg]] 
 
 
 ## Pinbelegung Arduino Mini Pro
