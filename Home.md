@@ -10,6 +10,8 @@
 
 [[/images/circuit.jpg]] 
 
+Connection Board
+[[/images/connection_board_.jpg]] 
 
 ## Pinbelegung Arduino Mini Pro
 
