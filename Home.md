@@ -11,7 +11,8 @@
 [[/images/circuit.jpg]] 
 
 Connection Board
-[[/images/connection_board_.jpg]] 
+
+[[/images/connection_board.jpg]] 
 
 ## Pinbelegung Arduino Mini Pro
 
