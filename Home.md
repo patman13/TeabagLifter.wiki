@@ -27,6 +27,6 @@ Connection Board
 
 [[/images/pololu_power_switch.jpg]] 
 
-[Plollu Power Switch](https://www.pololu.com/product/2808)
+[Pololu Power Switch](https://www.pololu.com/product/2808)
 
 
