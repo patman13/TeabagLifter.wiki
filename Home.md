@@ -6,6 +6,9 @@ Im Ruhezustand verbraucht das Gerät sehr wenig Strom (siehe Datenblatt des Powe
 
 [[/images/Teekasten.mov]] 
 
+https://github.com/patman13/TeabagLifter/assets/3024691/3ff2e31e-026d-469e-8270-76d4c56183f4
+
+
 
 # Hardware
 
