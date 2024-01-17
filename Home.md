@@ -4,10 +4,8 @@ Mit dem Taster wird die Spannungsversorgung des Arduino mittels des Power Switch
 Nach Ablauf der über das Poti eingestellten Zeit fährt der Arm wieder hoch und es wird ein Signalton ausgegeben.  Der Arduino schaltet sich über den Power Switch aus.
 Im Ruhezustand verbraucht das Gerät sehr wenig Strom (siehe Datenblatt des Power Switch).
 
-[[/images/Teekasten.mov]] 
 
-https://github.com/patman13/TeabagLifter/assets/3024691/3ff2e31e-026d-469e-8270-76d4c56183f4
-
+https://github.com/patman13/TeabagLifter/assets/3024691/012e656a-3178-4666-8f12-799b57cd9f7e
 
 
 # Hardware
